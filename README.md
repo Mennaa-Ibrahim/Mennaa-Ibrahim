@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Hi 👋, I'm Menna Ibrahim</h1>
-<h3 align="center">CS Student | AI & Software Engineering | Siemens Ambassador | Vice Head of PM @ MEGA MU</h3>
+<h3 align="center">CS Student | AI & Software Engineering | Siemens Ambassador | Nasa Space Apps Winner</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/menna-ibrahim-b29727276" target="_blank">
